@@ -33,7 +33,7 @@ export default function Footer() {
         <div>
           <h4 className="font-semibold mb-3">Contact</h4>
           <p className="text-neutral-500 text-xs">Tuol Kork, Phnom Penh, Cambodia</p>
-          <p className="text-neutral-500 text-xs mt-1">support@stylevibe.com</p>
+          <p className="text-neutral-500 text-xs mt-1">gen@fashion.com</p>
         </div>
       </div>
       <div className="border-t border-neutral-200 dark:border-neutral-800 py-4 text-center text-xs text-neutral-500">
